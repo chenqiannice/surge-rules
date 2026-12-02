@@ -1,0 +1,177 @@
+# 人工智能分流（Grok / Gemini / ChatGPT / Claude）
+# 策略名与此前 IBKR / Schwab 风格一致，全部走代理，不标 DIRECT
+# 只收录已用官网、官方文档/allowlist、CSP、证书、跳转或官方 App 关联文件核实的域名
+# 故意不收录过宽根域：google.com、googleapis.com、gstatic.com、x.com、twitter.com、
+# amazonaws.com、cloudflare.com、microsoft.com、apple.com、accounts.google.com 等
+# 这些产品若用 Google / X / Apple 通用账号登录，通用登录域需另有规则，本清单不把整套账号体系拉进来
+
+# ========== Grok / xAI / SpaceXSI ==========
+# x.ai 官网已跳转到 spacexsi.com（SpaceX Super Intelligence 品牌站）
+# api.x.ai、console.x.ai、accounts.x.ai、docs.x.ai、imgen.x.ai、vidgen.x.ai、
+# files-cdn.x.ai、assets.x.ai、media.x.ai、auth.x.ai、status.x.ai 均由 x.ai 后缀覆盖
+# docs.x.ai 会跳到 docs.grok.com；生图/视频、语音、文件、Console、Grok App 走这些后缀
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokbot.com
+# 用户内容、Artifacts、MCP 沙箱（accounts.x.ai / grok.com CSP 列出）
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grok-sandbox.com
+DOMAIN-SUFFIX,groktpcontent.com
+# starfleet.teachx.ai 出现在 grok.com CSP，NS 与 grokusercontent.com 相同
+DOMAIN-SUFFIX,teachx.ai
+# 与 spacexsi.com 使用同一 Cloudflare NS；addins/plugins.grok.gcp.mouseion.dev 出现在 accounts.x.ai CSP
+DOMAIN-SUFFIX,mouseion.dev
+# 仅收录已核实的 Grok-on-X 专用主机，不收录整个 x.com / twitter.com
+# 在 X 里用 Grok 仍要访问 x.com，需另行覆盖
+DOMAIN,grok.x.com
+# Grok Bot 市场静态资源（spacexsi.com / x.ai CSP 列出的专用桶名，不用 amazonaws.com 后缀）
+DOMAIN,grok-bot-marketplace-public-assets.s3.amazonaws.com
+DOMAIN,grok-bot-marketplace-public-assets.s3.us-east-1.amazonaws.com
+
+# ========== Gemini / Google AI ==========
+# 只写 Gemini / AI Studio / Notebook / DeepMind / Labs 等专用主机
+# 不写 DOMAIN-SUFFIX,google.com 或 googleapis.com
+# 官方 Gemini App 防火墙名单里还有 www.google.com、www.googleapis.com、gstatic、YouTube 等共用域，这里故意不收
+DOMAIN-SUFFIX,gemini.google
+DOMAIN,gemini.google.com
+# 遗留域，仍跳转到 gemini.google.com
+DOMAIN,bard.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+# Google AI 门户；ai.google.dev / generativeai.google 会跳到这里
+DOMAIN-SUFFIX,ai.google
+DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,aistudio.google.com
+# MakerSuite 遗留域，跳转到 AI Studio
+DOMAIN,makersuite.google.com
+DOMAIN-SUFFIX,ai.studio
+# NotebookLM 已更名为 Gemini Notebook，主站现为 notebook.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN,notebooklm.google.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN,jules.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN,labs.google.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN,flow.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN,opal.google.com
+DOMAIN,stitch.google.com
+DOMAIN,stitch.withgoogle.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity-unleash.goog
+DOMAIN-SUFFIX,gemma.ai
+# Gemini / AI Studio / Notebook / Code Assist / Antigravity 等专用 API 主机（精确到服务名，不是整个 googleapis.com）
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
+DOMAIN-SUFFIX,notebooklm.googleapis.com
+DOMAIN-SUFFIX,notebook.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,antigravity-pa.googleapis.com
+DOMAIN-SUFFIX,antigravity.googleapis.com
+DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com
+# Gemini 前端静态资源专用主机，不用 gstatic.com 后缀
+DOMAIN,gemini.gstatic.com
+# AI Studio / Gemini Web 后端，必须精确匹配，不能写 clients6.google.com 后缀
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+# 覆盖可能出现的其他 alkalimakersuite-pa 前缀主机，关键字本身已足够具体
+DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
+
+# ========== ChatGPT / OpenAI ==========
+# 官方 allowlist 含 *.openai.com、*.chatgpt.com、*.oaistatic.com、*.oaiusercontent.com、*.oaistatsig.com、*.auth.openai.com 等
+# 区域 API（us/eu/jp 等 *.api.openai.com）、Sora、Codex、Operator（operator.chatgpt.com 会进 chatgpt.com）、
+# 文件预览、流式 ws.chatgpt.com、桌面/iOS/Android 主机均由下列后缀覆盖
+DOMAIN-SUFFIX,openai.com
+# platform.openai.com CSP 列有 api.openai.org 及 api.unified-*.api.openai.org
+DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,chatgpt.com
+# chatgpt.com CSP 明确列出 *.chatgpt.site、*.embed.chatgpt.site
+DOMAIN-SUFFIX,chatgpt.site
+# 官方短域，跳转到 chatgpt.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,sora.com
+# 官方科学研究站短域，跳转到 openai.com/science/
+DOMAIN-SUFFIX,crixet.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+# 官方网络建议列出 cdn.openaimerge.com
+DOMAIN-SUFFIX,openaimerge.com
+# 官方“Authentic OpenAI domains”邮件域
+DOMAIN-SUFFIX,c-openai.com
+DOMAIN-SUFFIX,chatgpt.email
+# 生产站 CSP 中的实时/WebSocket 预备域
+DOMAIN-SUFFIX,chatgpt-staging.com
+DOMAIN-SUFFIX,openai-staging.com
+# ChatGPT Voice 曾用的 LiveKit 专用区；不收录共享的 host.livekit.cloud / turn.livekit.cloud
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+# 官方/可信清单中的 Azure、Imgix、Cloudflare 自定义主机（不含 openai 字串的或需精确列出）
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN,openaicom.imgix.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,openaiassets.blob.core.windows.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openai.com.cdn.cloudflare.net
+DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,platform.openai.com.cdn.cloudflare.net
+# 官方 allowlist / 清单中的 OpenAI 专用 Sentry 项目主机
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
+# 捕捉仍可能出现的 Azure Web PubSub 主机；字串较具体，误伤面小
+DOMAIN-KEYWORD,chatgpt-async-webps-prod-
+# 捕捉主机名里带 openai 的 CDN/云构造域；可能误伤名称里含 openai 的无关站，见报告
+DOMAIN-KEYWORD,openai
+
+# ========== Claude / Anthropic ==========
+# 官方 Claude Code / Claude Science 网络要求：claude.ai、claude.com、platform.claude.com、
+# sso.claude.com、api.anthropic.com、downloads.claude.ai、mcp-proxy.anthropic.com、
+# assets-proxy.anthropic.com、*.claudeusercontent.com、*.claudemcpcontent.com、*.mcp.claude.com
+# console.anthropic.com 现跳转到 platform.claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+# 官方短域，跳转到 claude.ai
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.new
+# 与 claude.ai 同 IP、同官方 Cloudflare NS
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,claudepages.dev
+# 跳转到 academy.claude.com
+DOMAIN-SUFFIX,claudeacademy.com
+# 官方 CLI（文档中的 ant auth login）预留域，与 claude.ai 同一 Cloudflare NS
+DOMAIN-SUFFIX,ant.dev
+# 与 claude.ai 同一 Cloudflare NS，社区清单收录的官方预留域（apex 可能无网站）
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,claudemcpclient.com
+# Anthropic 官网 CDN（社区清单 + 解析核实）
+DOMAIN,servd-anthropic-website.b-cdn.net
+# 官方 Claude Code / Claude Science allowlist 中的 Anthropic 专用 Sentry 项目
+DOMAIN,o1158394.ingest.us.sentry.io

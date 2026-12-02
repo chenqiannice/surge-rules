@@ -11,6 +11,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ibkr.li
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/boccn-direct.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/hk-banks.list,🇭🇰 Banking
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/schwab.list,📈 Charles Schwab
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ai.list,🤖 AI
 ```
 
 `boccn-direct.list` 只有内地中国银行相关后缀，建议挂 `DIRECT`，并写在 `hk-banks.list` 前面，避免内地中行 App 风控。
@@ -21,5 +22,6 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/schwab.
 - `hk-banks.list`：香港银行，包括中银香港、汇丰、恒生、众安、汇立、蚂蚁银行（香港）/ AlipayHK，以及渣打、花旗香港、东亚、星展香港、Mox、Livi、平安数字银行等。Pay+、汇丰证券+ / Reward+、恒生投资快没有独立主域，已被对应银行后缀覆盖。
 - `boccn-direct.list`：内地中国银行，建议直连。
 - `schwab.list`：嘉信理财（Charles Schwab），含区域站、自有 CDN、thinkorswim、仍在使用的 TD Ameritrade 官方域，以及更名后的 DAFgiving360。thinkorswim 桌面端除 HTTPS 外还会走 WebSocket（如 `*.schwabcloud.com`），域名已收入；如使用透明代理，需放行 WSS，不能只开 HTTP 代理。
+- `ai.list`：Grok / xAI、Gemini / Google AI、ChatGPT / OpenAI、Claude / Anthropic 的第一方及已核实工具主机。故意不收录过宽根域，例如 google.com、googleapis.com、x.com、accounts.google.com。
 
 规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD`，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。
