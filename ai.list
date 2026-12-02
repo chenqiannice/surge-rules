@@ -1,9 +1,4 @@
 # 人工智能分流（Grok / Gemini / ChatGPT / Claude）
-# 策略名与此前 IBKR / Schwab 风格一致，全部走代理，不标 DIRECT
-# 只收录已用官网、官方文档/allowlist、CSP、证书、跳转或官方 App 关联文件核实的域名
-# 故意不收录过宽根域：google.com、googleapis.com、gstatic.com、x.com、twitter.com、
-# amazonaws.com、cloudflare.com、microsoft.com、apple.com、accounts.google.com 等
-# 这些产品若用 Google / X / Apple 通用账号登录，通用登录域需另有规则，本清单不把整套账号体系拉进来
 
 # ========== Grok / xAI / SpaceXSI ==========
 # x.ai 官网已跳转到 spacexsi.com（SpaceX Super Intelligence 品牌站）
