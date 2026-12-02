@@ -1,0 +1,3 @@
+# 中国银行（内地）建议直连，避免国内 App 风控
+# 在 Surge 中请将本规则集的策略设为 DIRECT，并放在 hk-banks.list 之前
+DOMAIN-SUFFIX,boc.cn

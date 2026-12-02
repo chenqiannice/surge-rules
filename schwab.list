@@ -1,0 +1,66 @@
+# Charles Schwab (嘉信理财)
+# 核心官网、登录、客户端与交易（international / client / login / workplace / advisorservices、TOS 服务主机等均已被此后缀覆盖，不必再单写子域）
+DOMAIN-SUFFIX,schwab.com
+
+# 区域官网（.com 后缀覆盖不到这些 ccTLD）
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwab.com.sg
+# 官方 www.schwab.com CSP 列出 *.schwab.com.au；apex 解析在嘉信地址空间，当前无 www 记录
+DOMAIN-SUFFIX,schwab.com.au
+# 嘉信中国官网（教育/咨询，非内地券商开户）；apex 在嘉信地址空间，www 在腾讯云
+DOMAIN-SUFFIX,schwab.com.cn
+
+# 集团站点、自有 CDN、资管与职退
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,charlesschwab.com
+
+# 嘉信银行及职退/HSA/信托产品站（不含 schwab.com 字串的独立后缀）
+DOMAIN-SUFFIX,schwabbank.com
+DOMAIN-SUFFIX,schwabpcra.com
+DOMAIN-SUFFIX,schwabhsba.com
+DOMAIN-SUFFIX,schwabtrustbankcollectives.com
+DOMAIN-SUFFIX,schwabbankfunds.com
+DOMAIN-SUFFIX,schwabsavingsfundamentals.com
+DOMAIN-SUFFIX,schwabmoneywise.com
+
+# 顾问/机构站（部分会跳转到 advisorservices.schwab.com 或 client.schwab.com）
+DOMAIN-SUFFIX,schwabadvisorcenter.com
+DOMAIN-SUFFIX,schwabinstitutional.com
+DOMAIN-SUFFIX,schwaballiance.com
+DOMAIN-SUFFIX,schwabpt.com
+DOMAIN-SUFFIX,windhaveninvestments.com
+DOMAIN-SUFFIX,schwabintelligenttechnologies.com
+DOMAIN-SUFFIX,schwabjobs.com
+
+# 官方内部技术域与行情/交易 API（不含 schwab.com 字串；KEYWORD 也刮不到 .tech / .cloud / schwabapi）
+DOMAIN-SUFFIX,schwab.tech
+DOMAIN-SUFFIX,schwabcloud.com
+DOMAIN-SUFFIX,schwabapi.com
+
+# thinkorswim（TOS）交易平台——最容易漏的主域，名字里没有 schwab
+DOMAIN-SUFFIX,thinkorswim.com
+
+# TD Ameritrade 收购后仍在使用的官方域（官网会跳转到 schwab.com/welcome-to-schwab，部分主机与证书仍在用）
+DOMAIN-SUFFIX,tdameritrade.com
+DOMAIN-SUFFIX,ameritrade.com
+DOMAIN-SUFFIX,amtd.com
+DOMAIN-SUFFIX,tdainstitutional.com
+
+# Schwab Network（原 TD Ameritrade Network 财经节目）
+DOMAIN-SUFFIX,schwabnetwork.com
+DOMAIN-SUFFIX,tdameritradenetwork.com
+
+# 嘉善慈善（Schwab Charitable 已更名为 DAFgiving360，旧域仍在官方证书中）
+DOMAIN-SUFFIX,schwabcharitable.org
+DOMAIN-SUFFIX,dafgiving360.org
+# 官方证书 SAN 中的 DAFgiving360 别名，解析均在嘉信地址空间 / 官方 Akamai 主机
+DOMAIN-SUFFIX,dafgiving360.com
+DOMAIN-SUFFIX,daf360.com
+DOMAIN-SUFFIX,dafgiving360.us
+DOMAIN-SUFFIX,dafgiving360.charity
+DOMAIN-SUFFIX,dafgiving360.site

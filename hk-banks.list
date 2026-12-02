@@ -1,0 +1,73 @@
+# 汇丰集团 (HSBC) - 覆盖汇丰香港及企业网银
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN-SUFFIX,hsbcnet.com
+DOMAIN-SUFFIX,hsbcbc.com
+DOMAIN-SUFFIX,hsbc.co.uk
+DOMAIN,hsbc.edge.sdk.awswaf.com
+# 汇丰 Reward+、证券+（原「投资全速易」）官方产品页与下载均在 hsbc.com.hk 下，已被上方后缀覆盖，无需再加子域
+
+# 恒生银行 (Hang Seng Bank)
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hangsengbank.com
+# 恒生投资快官方页为 hangseng.com/investex，已被 hangseng.com 覆盖
+
+# 众安银行 (ZA Bank & ZA Group)
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,bank.za.group
+DOMAIN-SUFFIX,zainsure.za.group
+DOMAIN-SUFFIX,zafam.com
+DOMAIN-SUFFIX,zatech.com
+DOMAIN-SUFFIX,zachat.za.group
+DOMAIN-SUFFIX,za.app
+# 官方投资/加密货币站点，以及跳转到 bank.za.group 的短域名（现有后缀覆盖不到）
+DOMAIN-SUFFIX,zainvest.group
+DOMAIN-SUFFIX,zabank.com
+# 官方站点引用的 ZA 自有 CDN（不是 Akamai / CloudFront 根域）
+DOMAIN-SUFFIX,zaticdn.com
+
+# 中银香港 (BOCHK)
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,bochk.com.hk
+# 中银信用卡（国际）网上服务；BoC Pay+ 产品页在 bochk.com，无独立 Pay+ 主域
+DOMAIN-SUFFIX,boccc.com.hk
+# 中银信用卡旧官网，现仍跳转到 bochk.com 信用卡页
+DOMAIN-SUFFIX,boci.com.hk
+
+# 渣打银行 (Standard Chartered)
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,sc.com.hk
+DOMAIN-SUFFIX,standardchartered.com
+DOMAIN-SUFFIX,standardchartered.com.hk
+
+# 花旗香港 (Citibank HK)
+DOMAIN-SUFFIX,citibank.com.hk
+DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citi.com.hk
+
+# 东亚银行 (BEA)
+DOMAIN-SUFFIX,hkbea.com
+
+# 星展香港 (DBS HK)
+DOMAIN-SUFFIX,dbs.com.hk
+
+# 其他香港虚拟银行 (Virtual Banks)
+# Mox Bank (渣打旗下)
+DOMAIN-SUFFIX,mox.com
+# Livi Bank (中银旗下理慧银行)
+DOMAIN-SUFFIX,livibank.com
+# WeLab Bank (汇立银行)
+DOMAIN-SUFFIX,welab.bank
+# 汇立官方集团站，以及会跳转到 welab.co 的区域域名（现有 welab.bank 覆盖不到）
+DOMAIN-SUFFIX,welab.co
+DOMAIN-SUFFIX,welab.com.hk
+# PAOB (平安壹账通) / 已更名为平安数字银行（国际）
+DOMAIN-SUFFIX,paob.com.hk
+DOMAIN-SUFFIX,pingandb.com
+
+# 蚂蚁银行（香港）Ant Bank (Hong Kong)
+DOMAIN-SUFFIX,antbank.hk
+# 支付宝香港 AlipayHK（港版独立域；不要用 alipay.com / alipay.cn，以免把内地支付宝一并走代理）
+DOMAIN-SUFFIX,alipayhk.com
+DOMAIN-SUFFIX,alipay.hk
+DOMAIN-SUFFIX,alipayhk.co
