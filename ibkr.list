@@ -1,0 +1,66 @@
+# Interactive Brokers (IBKR)
+# 核心交易域名与官网
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,interactivebrokers.com.hk
+DOMAIN-SUFFIX,interactivebrokers.co.uk
+DOMAIN-SUFFIX,interactivebrokers.ca
+DOMAIN-SUFFIX,interactivebrokers.eu
+DOMAIN-SUFFIX,interactivebrokers.ie
+DOMAIN-SUFFIX,interactivebrokers.hu
+DOMAIN-SUFFIX,interactivebrokers.com.au
+DOMAIN-SUFFIX,interactivebrokers.co.jp
+DOMAIN-SUFFIX,interactivebrokers.co.in
+
+# IBKR 内部服务、API 及 CDN 节点
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkr.com.hk
+DOMAIN-SUFFIX,ibkr.info
+DOMAIN-SUFFIX,ibkr.me
+DOMAIN-SUFFIX,ibllc.com
+
+# 行情及交易中间服务
+DOMAIN-SUFFIX,market-data.interactivebrokers.com
+DOMAIN-SUFFIX,feed.interactivebrokers.com
+
+# TWS 与客户端认证/更新节点
+DOMAIN-KEYWORD,interactivebrokers
+DOMAIN-KEYWORD,ibkr
+
+# 中国大陆官网与 TWS 网关（官方 Host and Ports；ibllc.com 覆盖不到 .cn）
+DOMAIN-SUFFIX,ibllc.com.cn
+DOMAIN-SUFFIX,ibkr.com.cn
+
+# 区域官网后缀（官方 Host and Ports / 官方站点 CSP 列出，现有规则未收录）
+DOMAIN-SUFFIX,interactivebrokers.com.sg
+DOMAIN-SUFFIX,interactivebrokers.hk
+DOMAIN-SUFFIX,interactivebrokers.ch
+DOMAIN-SUFFIX,interactivebrokers.lu
+
+# 官方教育、指南与产品站点
+DOMAIN-SUFFIX,ibkrguides.com
+DOMAIN-SUFFIX,ibkrcampus.com
+DOMAIN-SUFFIX,portfolioanalyst.com
+DOMAIN-SUFFIX,interactiveadvisors.com
+DOMAIN-SUFFIX,ibkram.com
+DOMAIN-SUFFIX,clientam.com
+DOMAIN-SUFFIX,clientam.com.hk
+DOMAIN-SUFFIX,clientam.ch
+
+# 官方区域短域名（与已有 ibkr.com.hk 同类；实测会跳转到对应区域官网）
+DOMAIN-SUFFIX,ibkr.ca
+DOMAIN-SUFFIX,ibkr.co.uk
+DOMAIN-SUFFIX,ibkr.ie
+DOMAIN-SUFFIX,ibkr.eu
+DOMAIN-SUFFIX,ibkr.co.in
+DOMAIN-SUFFIX,ibkr.com.au
+DOMAIN-SUFFIX,ibkr.com.sg
+DOMAIN-SUFFIX,ibkr.sg
+DOMAIN-SUFFIX,ibkr.ch
+DOMAIN-SUFFIX,ibkr.jp
+DOMAIN-SUFFIX,ibkr.in
+
+# 官方证书与跳转证实的主后缀（不含 ibkr / interactivebrokers 字串，KEYWORD 刮不到）
+DOMAIN-SUFFIX,ibtws.com
+
+# 官方下载站声明信任的系统状态域名（.com 后缀覆盖不到 .net）
+DOMAIN-SUFFIX,interactivebrokers.net
