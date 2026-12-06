@@ -4,7 +4,10 @@
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,amazonvideo.cc
+DOMAIN-SUFFIX,amazonvideo.net
+DOMAIN-SUFFIX,amazonvideo.org
 DOMAIN-SUFFIX,amazonprimevideos.com
+DOMAIN-SUFFIX,amazonprimevideo.com
 DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,primevideo.cc
 DOMAIN-SUFFIX,primevideo.info
@@ -17,6 +20,8 @@ DOMAIN-SUFFIX,amazonprimevideo.cn
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,pv-cdn.net
+# Amazon Video on Demand Akamai 专用主机名
+DOMAIN,avodmp4s3ww-a.akamaihd.net
 
 # ========== Amazon Video API（精确；不收录整个 amazon.com）==========
 DOMAIN,atv-ps.amazon.com

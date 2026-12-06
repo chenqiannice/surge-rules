@@ -10,6 +10,8 @@ DOMAIN-SUFFIX,discomax.com
 
 # ========== First-party media CDN ==========
 DOMAIN-SUFFIX,warnermediacdn.com
+# Limelight 上的 HBO Max 专用主机
+DOMAIN,hbomaxdash.s.llnwi.net
 
 # ========== HBO / HBO Go legacy ==========
 DOMAIN-SUFFIX,hbo.com

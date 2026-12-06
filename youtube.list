@@ -10,10 +10,18 @@ DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,youtubego.com
+DOMAIN-SUFFIX,youtubego.co.in
+DOMAIN-SUFFIX,youtubego.co.id
+DOMAIN-SUFFIX,youtubego.com.br
+DOMAIN-SUFFIX,youtubego.id
+DOMAIN-SUFFIX,youtubego.in
 DOMAIN-SUFFIX,withyoutube.com
+DOMAIN-SUFFIX,youtubefanfest.com
+DOMAIN-SUFFIX,youtube.tv
 
 # ========== Video / image CDN ==========
 DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,googlevideo.cn
 DOMAIN-SUFFIX,ytimg.com
 # 频道头像；不收录整个 ggpht.com / googleusercontent.com
 DOMAIN,yt3.ggpht.com
