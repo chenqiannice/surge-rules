@@ -1,0 +1,30 @@
+# YouTube / YouTube Music / YouTube Premium
+
+# ========== App / site / short links ==========
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,youtubekids.com
+DOMAIN-SUFFIX,youtubegaming.com
+DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubego.com
+DOMAIN-SUFFIX,withyoutube.com
+
+# ========== Video / image CDN ==========
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,ytimg.com
+# 频道头像；不收录整个 ggpht.com / googleusercontent.com
+DOMAIN,yt3.ggpht.com
+DOMAIN,yt3.googleusercontent.com
+
+# ========== YouTube API（精确主机，不是整个 googleapis.com）==========
+DOMAIN,youtubei.googleapis.com
+DOMAIN,youtube.googleapis.com
+DOMAIN,youtubeembeddedplayer.googleapis.com
+DOMAIN,youtube-ui.l.google.com
+DOMAIN,wide-youtube.l.google.com
+
+# ========== 区域站（youtube.co.uk 等；.com 后缀覆盖不到）==========
+DOMAIN-KEYWORD,youtube

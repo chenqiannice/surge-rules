@@ -1,0 +1,31 @@
+# Max / HBO Max
+
+# ========== Streaming service ==========
+DOMAIN-SUFFIX,hbomax.com
+DOMAIN-SUFFIX,hbomax.eu
+DOMAIN-SUFFIX,hbomaxcdn.com
+DOMAIN-SUFFIX,max.com
+# auth.max.com → *.discomax.com
+DOMAIN-SUFFIX,discomax.com
+
+# ========== First-party media CDN ==========
+DOMAIN-SUFFIX,warnermediacdn.com
+
+# ========== HBO / HBO Go legacy ==========
+DOMAIN-SUFFIX,hbo.com
+DOMAIN-SUFFIX,hbonow.com
+DOMAIN-SUFFIX,hbogo.com
+DOMAIN-SUFFIX,hbogo.eu
+DOMAIN-SUFFIX,hbogo.co.th
+DOMAIN-SUFFIX,hbogoasia.com
+DOMAIN-SUFFIX,hbogoasia.hk
+DOMAIN-SUFFIX,hbogoasia.id
+DOMAIN-SUFFIX,hbogoasia.my
+DOMAIN-SUFFIX,hbogoasia.ph
+DOMAIN-SUFFIX,hbogoasia.sg
+DOMAIN-SUFFIX,hbogoasia.tw
+DOMAIN-SUFFIX,hboasia.com
+DOMAIN-SUFFIX,hbonordic.com
+DOMAIN-SUFFIX,hbonordic.tv
+DOMAIN-SUFFIX,maxgo.com
+DOMAIN-SUFFIX,h264.io

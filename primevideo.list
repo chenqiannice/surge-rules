@@ -1,0 +1,32 @@
+# Amazon Prime Video
+
+# ========== Storefront / app ==========
+DOMAIN-SUFFIX,primevideo.com
+DOMAIN-SUFFIX,amazonvideo.com
+DOMAIN-SUFFIX,amazonvideo.cc
+DOMAIN-SUFFIX,amazonprimevideos.com
+DOMAIN-SUFFIX,prime-video.com
+DOMAIN-SUFFIX,primevideo.cc
+DOMAIN-SUFFIX,primevideo.info
+DOMAIN-SUFFIX,primevideo.org
+DOMAIN-SUFFIX,primevideo.tv
+DOMAIN-SUFFIX,amazonprimevideo.com.cn
+DOMAIN-SUFFIX,amazonprimevideo.cn
+
+# ========== First-party video CDN ==========
+DOMAIN-SUFFIX,aiv-cdn.net
+DOMAIN-SUFFIX,aiv-delivery.net
+DOMAIN-SUFFIX,pv-cdn.net
+
+# ========== Amazon Video API（精确；不收录整个 amazon.com）==========
+DOMAIN,atv-ps.amazon.com
+DOMAIN-KEYWORD,atv-ps-
+DOMAIN-KEYWORD,atv-ext.amazon
+DOMAIN-KEYWORD,atv-ext-
+
+# ========== 海报图主机（不收录整个 media-amazon.com）==========
+DOMAIN,m.media-amazon.com
+
+# ========== Fire TV / device video ==========
+DOMAIN-SUFFIX,prod.service.minerva.devices.a2z.com
+DOMAIN,global.telemetry.insights.video.a2z.com

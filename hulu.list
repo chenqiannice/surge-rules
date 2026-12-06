@@ -1,0 +1,24 @@
+# Hulu
+
+# ========== US service ==========
+DOMAIN-SUFFIX,hulu.com
+DOMAIN-SUFFIX,huluim.com
+DOMAIN-SUFFIX,hulustream.com
+DOMAIN-SUFFIX,huluqa.com
+DOMAIN-SUFFIX,hulu.tv
+# BAMTech 上的 Hulu 专用播放主机
+DOMAIN,hulu.playback.edge.bamgrid.com
+
+# ========== Hulu Japan ==========
+DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,happyon.jp
+DOMAIN-SUFFIX,hjholdings.jp
+
+# ========== Brand / redirect ==========
+DOMAIN-SUFFIX,hulu.us
+DOMAIN-SUFFIX,huluapp.com
+DOMAIN-SUFFIX,huluplus.com
+DOMAIN-SUFFIX,myhulu.com
+DOMAIN-SUFFIX,registerhulu.com
+DOMAIN-SUFFIX,thehulubraintrust.com
+DOMAIN-SUFFIX,findyourlimits.com
