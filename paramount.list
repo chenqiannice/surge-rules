@@ -1,0 +1,11 @@
+# Paramount+
+
+# ========== Service / static ==========
+DOMAIN-SUFFIX,paramountplus.com
+DOMAIN-SUFFIX,pplusstatic.com
+DOMAIN-SUFFIX,pplus.legal
+
+# ========== CBS Interactive streaming platform ==========
+DOMAIN-SUFFIX,cbsi.com
+DOMAIN-SUFFIX,cbsivideo.com
+DOMAIN-SUFFIX,cbsaavideo.com

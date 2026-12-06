@@ -1,0 +1,24 @@
+# Netflix
+
+# ========== Core / Open Connect ==========
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,netflix.net
+DOMAIN-SUFFIX,netflix.ca
+DOMAIN-SUFFIX,netflix.com.au
+DOMAIN-SUFFIX,nflxvideo.net
+DOMAIN-SUFFIX,nflxext.com
+DOMAIN-SUFFIX,nflximg.net
+DOMAIN-SUFFIX,nflximg.com
+DOMAIN-SUFFIX,nflxso.net
+DOMAIN-SUFFIX,nflxsearch.net
+
+# ========== Speed test / brand / editorial ==========
+DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,netflixinvestor.com
+DOMAIN-SUFFIX,netflixtechblog.com
+DOMAIN-SUFFIX,netflixstudios.com
+DOMAIN-SUFFIX,tudum.com
+DOMAIN-SUFFIX,tudumext.com
+DOMAIN-SUFFIX,netflix.shop
+DOMAIN-SUFFIX,netflixhouse.com
+DOMAIN-SUFFIX,netflixqueue.com
