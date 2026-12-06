@@ -1,0 +1,104 @@
+# Disney+ / ESPN+
+
+# ========== Shared platform (BAMTech / Disney Streaming) ==========
+# disneyplus.com / plus.espn.com HTML、证书 SAN；BAMTech 官网 bamtech.net
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,bamgrid.net
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,twdcgrid.net
+DOMAIN-SUFFIX,dssott.com
+DOMAIN-SUFFIX,dssedge.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,disneystreaming.com
+DOMAIN-SUFFIX,dtci.co
+DOMAIN-SUFFIX,dtci.technology
+
+# ========== Disney+ ==========
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disneyplus.link
+DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN-SUFFIX,mydisney.com
+DOMAIN-SUFFIX,disneysubscription.com
+DOMAIN-SUFFIX,disneyredirects.com
+# Android assetlinks / 登录页；不收录整个 disney.com
+DOMAIN,login.disney.com
+DOMAIN,my.disney.com
+# plus.espn.com / disneyplus 登录注册 CDN（go.com 过宽，只收 registerdisney）
+DOMAIN-SUFFIX,registerdisney.go.com
+DOMAIN,cdn.unid.go.com
+# 日本站跳转链 disneyplus.jp → disneyplus.disney.co.jp → disneyplus.com
+DOMAIN,disneyplus.disney.co.jp
+# Branch 深链专用主机（不收录 bn5x.net）
+DOMAIN,disneyplus.bn5x.net
+
+# Star+ 已并入 Disney+；starplus.com 官方 301 到 disneyplus.com
+DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starott.com
+
+# 区域官方 apex（NS 与 disneyplus.com 同系或 dig.com / disneyinternational.net；.com 后缀覆盖不到）
+DOMAIN-SUFFIX,disneyplus.ae
+DOMAIN-SUFFIX,disneyplus.at
+DOMAIN-SUFFIX,disneyplus.be
+DOMAIN-SUFFIX,disneyplus.ca
+DOMAIN-SUFFIX,disneyplus.ch
+DOMAIN-SUFFIX,disneyplus.co
+DOMAIN-SUFFIX,disneyplus.co.il
+DOMAIN-SUFFIX,disneyplus.co.kr
+DOMAIN-SUFFIX,disneyplus.co.nz
+DOMAIN-SUFFIX,disneyplus.co.uk
+DOMAIN-SUFFIX,disneyplus.co.za
+DOMAIN-SUFFIX,disneyplus.com.ar
+DOMAIN-SUFFIX,disneyplus.com.au
+DOMAIN-SUFFIX,disneyplus.com.br
+DOMAIN-SUFFIX,disneyplus.com.co
+DOMAIN-SUFFIX,disneyplus.com.hk
+DOMAIN-SUFFIX,disneyplus.com.mx
+DOMAIN-SUFFIX,disneyplus.com.pe
+DOMAIN-SUFFIX,disneyplus.com.ph
+DOMAIN-SUFFIX,disneyplus.com.sg
+DOMAIN-SUFFIX,disneyplus.com.tr
+DOMAIN-SUFFIX,disneyplus.com.tw
+DOMAIN-SUFFIX,disneyplus.com.ve
+DOMAIN-SUFFIX,disneyplus.cz
+DOMAIN-SUFFIX,disneyplus.de
+DOMAIN-SUFFIX,disneyplus.dk
+DOMAIN-SUFFIX,disneyplus.ee
+DOMAIN-SUFFIX,disneyplus.es
+DOMAIN-SUFFIX,disneyplus.eu
+DOMAIN-SUFFIX,disneyplus.fi
+DOMAIN-SUFFIX,disneyplus.fr
+DOMAIN-SUFFIX,disneyplus.gr
+DOMAIN-SUFFIX,disneyplus.hk
+DOMAIN-SUFFIX,disneyplus.hu
+DOMAIN-SUFFIX,disneyplus.id
+DOMAIN-SUFFIX,disneyplus.ie
+DOMAIN-SUFFIX,disneyplus.in
+DOMAIN-SUFFIX,disneyplus.is
+DOMAIN-SUFFIX,disneyplus.it
+DOMAIN-SUFFIX,disneyplus.jp
+DOMAIN-SUFFIX,disneyplus.kr
+DOMAIN-SUFFIX,disneyplus.lt
+DOMAIN-SUFFIX,disneyplus.lu
+DOMAIN-SUFFIX,disneyplus.lv
+DOMAIN-SUFFIX,disneyplus.me
+DOMAIN-SUFFIX,disneyplus.mx
+DOMAIN-SUFFIX,disneyplus.my
+DOMAIN-SUFFIX,disneyplus.nl
+DOMAIN-SUFFIX,disneyplus.no
+DOMAIN-SUFFIX,disneyplus.pl
+DOMAIN-SUFFIX,disneyplus.pt
+DOMAIN-SUFFIX,disneyplus.ro
+DOMAIN-SUFFIX,disneyplus.se
+DOMAIN-SUFFIX,disneyplus.sg
+DOMAIN-SUFFIX,disneyplus.sk
+DOMAIN-SUFFIX,disneyplus.tr
+DOMAIN-SUFFIX,disneyplus.tw
+DOMAIN-SUFFIX,disneyplus.uk
+
+# ========== ESPN+ / ESPN Select·Unlimited ==========
+# plus.espn.com、stream.espn.com、secure.web.plus.espn.com、watch.*.api.espn.com 均在 espn.com 下
+DOMAIN-SUFFIX,espn.com
+DOMAIN-SUFFIX,espncdn.com
+DOMAIN-SUFFIX,espnplus.com
+DOMAIN-SUFFIX,watchespn.com
+DOMAIN-SUFFIX,espn.net
