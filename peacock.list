@@ -8,3 +8,4 @@ DOMAIN-SUFFIX,nbcuott.com
 
 # ========== CSP media-src 精确主机（不收录 nbcuni.com）==========
 DOMAIN,roost.nbcuni.com
+DOMAIN,together.nbcuni.com

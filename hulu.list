@@ -8,6 +8,8 @@ DOMAIN-SUFFIX,huluqa.com
 DOMAIN-SUFFIX,hulu.tv
 # BAMTech 上的 Hulu 专用播放主机
 DOMAIN,hulu.playback.edge.bamgrid.com
+# Hulu 图片 Akamai 专用主机
+DOMAIN,assetshuluimcom-a.akamaihd.net
 
 # ========== Hulu Japan ==========
 DOMAIN-SUFFIX,hulu.jp
@@ -22,3 +24,13 @@ DOMAIN-SUFFIX,myhulu.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,findyourlimits.com
+
+# ========== Hulu ASN / CDN IP ==========
+# PeeringDB AS23286 Hulu / HULUPROD（不收录整个 Disney Streaming AS-DSS-ALL）
+IP-ASN,23286,no-resolve
+IP-CIDR,199.60.116.0/24,no-resolve
+IP-CIDR,199.200.50.0/23,no-resolve
+IP-CIDR,208.91.156.0/23,no-resolve
+IP-CIDR,208.91.158.0/23,no-resolve
+IP-CIDR,8.28.124.0/24,no-resolve
+IP-CIDR,8.28.125.0/24,no-resolve

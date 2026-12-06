@@ -9,3 +9,8 @@ DOMAIN-SUFFIX,pplus.legal
 DOMAIN-SUFFIX,cbsi.com
 DOMAIN-SUFFIX,cbsivideo.com
 DOMAIN-SUFFIX,cbsaavideo.com
+
+# ========== Account / legal hosts used by Paramount+ site ==========
+DOMAIN,legal.paramount.com
+DOMAIN,privacy.paramount.com
+DOMAIN,cdn.privacy.paramount.com
