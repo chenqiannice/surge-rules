@@ -1,0 +1,16 @@
+# 沉浸式翻译（国际版）
+
+# 官网、Web App、API、配置、静态资源、下载与实时翻译
+DOMAIN-SUFFIX,immersivetranslate.com
+
+# 官方备用域名（managedHostStrategy backup）
+DOMAIN-SUFFIX,imtintl.com
+
+# 官方加速域名（managedHostStrategy acceleration）
+DOMAIN-SUFFIX,imtedge.com
+
+# 官方术语库（国际版插件与 Web App 共用）
+DOMAIN,assets.immersivetranslate.cn
+
+# 旧版设置页与油猴脚本命名空间
+DOMAIN,immersive-translate.owenyoung.com

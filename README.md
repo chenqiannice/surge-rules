@@ -22,6 +22,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/hulu.li
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/paramount.list,📺 Paramount+
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/peacock.list,📺 Peacock
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/spotify.list,💿 Spotify
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/immersive-translate.list,🌐 Immersive Translate
 ```
 
 `boccn-direct.list` 只有内地中国银行相关后缀，建议挂 `DIRECT`，并写在 `hk-banks.list` 前面，避免内地中行 App 风控。
