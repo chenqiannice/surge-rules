@@ -1,0 +1,46 @@
+# Stan
+
+# ========== Web / API / apps / login ==========
+DOMAIN-SUFFIX,stan.com.au
+
+# ========== Playback CDN ==========
+DOMAIN-SUFFIX,stan.video
+
+# ========== Image CDN ==========
+DOMAIN,streamcoimg-a.akamaihd.net
+
+# ========== Stan Akamai playback hosts ==========
+DOMAIN,stan.akamaized.net
+DOMAIN-KEYWORD,-stan.akamaized.net
+
+# ========== Newsroom ==========
+DOMAIN-SUFFIX,stan.news
+
+# ========== Brand and campaign domains ==========
+DOMAIN-SUFFIX,stan.au
+DOMAIN-SUFFIX,stan.net.au
+DOMAIN-SUFFIX,stan-entertainment.com
+DOMAIN-SUFFIX,stanentertainment.com
+DOMAIN-SUFFIX,stanentertainment.com.au
+DOMAIN-SUFFIX,stancom.au
+DOMAIN-SUFFIX,stann.com.au
+DOMAIN-SUFFIX,sten.com.au
+DOMAIN-SUFFIX,wwwstan.com
+DOMAIN-SUFFIX,wwwstan.com.au
+DOMAIN-SUFFIX,friendsonstan.com
+DOMAIN-SUFFIX,friendsonstan.com.au
+DOMAIN-SUFFIX,winwithstan.com.au
+DOMAIN-SUFFIX,optussportonstan.au
+DOMAIN-SUFFIX,optussportonstan.com
+DOMAIN-SUFFIX,optussportonstan.com.au
+DOMAIN-SUFFIX,optussportsonstan.com
+DOMAIN-SUFFIX,stansport.com.au
+DOMAIN-SUFFIX,stansports.com.au
+DOMAIN-SUFFIX,stan.rugby
+
+# ========== Show campaign domains redirecting to Stan ==========
+DOMAIN-SUFFIX,hungryeyes.com.au
+DOMAIN-SUFFIX,noactivity.com.au
+DOMAIN-SUFFIX,wolfcreek.com.au
+DOMAIN-SUFFIX,theotherguy.com.au
+DOMAIN-SUFFIX,outbacksafaritours.com.au
