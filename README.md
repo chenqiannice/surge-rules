@@ -21,6 +21,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/appletv
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/hulu.list,📺 Hulu
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/paramount.list,📺 Paramount+
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/peacock.list,📺 Peacock
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/stan.list,📺 Stan
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/spotify.list,💿 Spotify
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/immersive-translate.list,🌐 Immersive Translate
 ```
