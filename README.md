@@ -12,6 +12,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/boccn-d
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/hk-banks.list,🇭🇰 Banking
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/schwab.list,📈 Charles Schwab
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ai.list,🤖 AI
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/muse.list,🤖 Muse
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/disney-espn.list,🎬 Disney+
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/netflix.list,📺 Netflix
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/youtube.list,📺 YouTube

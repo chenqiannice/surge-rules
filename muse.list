@@ -1,0 +1,44 @@
+# Muse
+
+# ========== Muse core (web / API / apps) ==========
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,hatch.club
+
+# ========== Cloud VM gateways ==========
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,willow606.com
+DOMAIN,node.hatch.one
+
+# ========== User content / generated assets / agent apps ==========
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+
+# ========== Meta AI ==========
+DOMAIN-SUFFIX,meta.ai
+
+# ========== Meta account / login / Graph ==========
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN,www.instagram.com
+
+# ========== Meta media / CDN (shared with other Meta apps) ==========
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,cdn.whatsapp.net
+DOMAIN-SUFFIX,oculuscdn.com
+
+# ========== Meta analytics ==========
+DOMAIN-SUFFIX,fbpigeon.com
+
+# ========== Meta privacy relay (OHTTP) ==========
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-dev.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
