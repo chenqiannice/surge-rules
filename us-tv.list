@@ -1,0 +1,82 @@
+# US TV
+
+# ========== ABC ==========
+DOMAIN-SUFFIX,edgedatg.com
+
+# ========== CBS ==========
+DOMAIN-SUFFIX,cbs
+DOMAIN-SUFFIX,cbs.com
+DOMAIN-SUFFIX,cbscorporation.com
+DOMAIN-SUFFIX,cbsi.live.ott.irdeto.com
+DOMAIN-SUFFIX,cbsi.video
+DOMAIN-SUFFIX,cbsiam.com
+DOMAIN-SUFFIX,cbsig.net
+DOMAIN-SUFFIX,cbsimg.net
+DOMAIN-SUFFIX,cbsinteractive.com
+DOMAIN-SUFFIX,cbsistatic.com
+DOMAIN-SUFFIX,cbsnews.com
+DOMAIN-SUFFIX,cbsplaylistserver.aws.syncbak.com
+DOMAIN-SUFFIX,cbspressexpress.com
+DOMAIN-SUFFIX,cbsradio.com
+DOMAIN-SUFFIX,cbsservice.aws.syncbak.com
+DOMAIN-SUFFIX,cbssports.com
+DOMAIN-SUFFIX,cbsstatic.com
+DOMAIN-SUFFIX,cbsstore.com
+DOMAIN-SUFFIX,cbssvideo.com
+DOMAIN-SUFFIX,cbstelevisioncity.com
+DOMAIN-SUFFIX,paramount.com
+DOMAIN-SUFFIX,pluto.tv
+DOMAIN-SUFFIX,showtime.com
+DOMAIN-SUFFIX,viacbs.com
+DOMAIN-SUFFIX,viacom.com
+DOMAIN-SUFFIX,viacomcbs.com
+DOMAIN-SUFFIX,viacomcbspressexpress.com
+USER-AGENT,PPlus*
+PROCESS-NAME,com.cbs.app
+PROCESS-NAME,com.showtime.standalone
+
+# ========== FOX ==========
+DOMAIN,cdn-fox-networks-group-green.akamaized.net
+DOMAIN,d3cv4a9a9wh0bt.cloudfront.net
+DOMAIN,foxsports01-i.akamaihd.net
+DOMAIN,foxsports02-i.akamaihd.net
+DOMAIN,foxsports03-i.akamaihd.net
+DOMAIN,staticasiafox.akamaized.net
+DOMAIN-SUFFIX,foxplus.com
+DOMAIN-SUFFIX,fox.com
+DOMAIN-SUFFIX,foxdcg.com
+DOMAIN-SUFFIX,theplatform.com
+DOMAIN-SUFFIX,uplynk.com
+USER-AGENT,FOX%20NOW*
+
+# ========== NBC ==========
+DOMAIN-SUFFIX,bravotv.com
+DOMAIN-SUFFIX,cnbc.com
+DOMAIN-SUFFIX,cnbcfm.com
+DOMAIN-SUFFIX,eluniverso.com
+DOMAIN-SUFFIX,eonline.com
+DOMAIN-SUFFIX,msnbc.com
+DOMAIN-SUFFIX,nbc-sports.go-vip.net
+DOMAIN-SUFFIX,nbc.co
+DOMAIN-SUFFIX,nbc.com
+DOMAIN-SUFFIX,nbcnews.com
+DOMAIN-SUFFIX,nbcsports.com
+DOMAIN-SUFFIX,nbcsports.h-cdn.com
+DOMAIN-SUFFIX,nbcudigitaladops.com
+DOMAIN-SUFFIX,nbcuni.com
+DOMAIN-SUFFIX,oxygen.com
+DOMAIN-SUFFIX,s-nbcnews.com
+DOMAIN-SUFFIX,syfy.com
+DOMAIN-SUFFIX,telemundo.com
+DOMAIN-SUFFIX,universalkids.com
+DOMAIN-SUFFIX,usanetwork.com
+
+# ========== Hulu ==========
+DOMAIN-SUFFIX,cws-hulu.conviva.com
+DOMAIN-SUFFIX,hulu.hb.omtrdc.net
+DOMAIN-SUFFIX,hulu.sc.omtrdc.net
+DOMAIN-SUFFIX,huluad.com
+
+# ========== Fubo ==========
+DOMAIN-SUFFIX,fubo.tv
+DOMAIN-SUFFIX,fubotv.com
