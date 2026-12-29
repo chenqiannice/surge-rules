@@ -34,6 +34,28 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/tidal.l
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple-news.list,🇺🇲 美国
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/dropbox.list,📦 Dropbox
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/speedtest.list,✈️ Speedtest
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/google-voice.list,🇺🇲 美国
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ban-ad.list,🛑 广告拦截
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ban-program-ad.list,🍃 应用净化
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple-intelligence.list,✨ 人工智能
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/sling.list,💫 American streaming
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/bbc.list,📺 BBC
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/abema.list,🇯🇵 日本
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/dazn.list,🥊 DAZN
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/tiktok.list,🎵 Tiktok
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/microsoft.list,Ⓜ️ 微软服务
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple.list,🍎 苹果服务
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/google-drive.list,🤖️ 谷歌云盘
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/twitter.list,🐦 Twitter
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/telegram.list,📲 电报信息
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/paypal.list,💳 贝宝支付
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/steam-cn.list,🎯 全球直连
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/steam.list,🎮 游戏平台
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/playstation.list,🎮 游戏平台
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/netease-music.list,🎵 网易云音乐
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-media.list,🌏 国内媒体
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/proxy-gfw.list,🔰 节点选择
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-direct.list,🎯 全球直连
 ```
 
 `boccn-direct.list` 只有内地中国银行相关后缀，建议挂 `DIRECT`，并写在 `hk-banks.list` 前面，避免内地中行 App 风控。
@@ -64,5 +86,27 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/speedte
 - `apple-news.list`：Apple News，建议放在通用 Apple 规则之前。
 - `dropbox.list`：Dropbox，含文件存储与分享域名。
 - `speedtest.list`：Speedtest，含 Ookla 与 speed.cloudflare.com。
+- `google-voice.list`：Google Voice，含 voice.google.com、telephony.goog、Voice API / 实时信令主机、STUN，以及账号登录 accounts.google.com、oauth2.googleapis.com 和推送 mtalk.google.com。建议指向固定的美国节点，并放在 google-drive.list 与通用代理规则之前。accounts.google.com、clients6.google.com、mtalk.google.com 也是其他 Google 服务共用的主机。
+- `ban-ad.list`：常见广告关键字与广告联盟。
+- `ban-program-ad.list`：常用应用的去广告规则。
+- `apple-intelligence.list`：Apple Intelligence、Siri 与搜索相关域名。
+- `sling.list`：Sling TV。
+- `bbc.list`：BBC 与 BBC iPlayer。
+- `abema.list`：Abema。
+- `dazn.list`：DAZN。
+- `tiktok.list`：TikTok。其中 snssdk.com 也用于抖音，如需抖音直连，请把 douyin-direct.list 放在本规则集之前。
+- `microsoft.list`：微软服务，合并了 OneDrive、Microsoft 与 Bing。
+- `apple.list`：苹果服务，合并了 Apple 规则与 Apple 域名集，一条 RULE-SET 即可引用。
+- `google-drive.list`：Google Drive 与 Google Docs。含 www.googleapis.com 与 googleusercontent.com，会命中其他 Google 服务的部分 API 与图片流量，建议放在 Google 专项规则之后。
+- `twitter.list`：Twitter / X。
+- `telegram.list`：Telegram，含域名与 IP 段。
+- `paypal.list`：PayPal。
+- `steam-cn.list`：Steam 国内下载与蒸汽平台，建议直连，并放在 steam.list 之前。
+- `steam.list`：Steam。
+- `playstation.list`：PlayStation。
+- `netease-music.list`：网易云音乐。
+- `china-media.list`：国内媒体，合并了哔哩哔哩、爱奇艺、优酷、腾讯视频等与人人影视。
+- `proxy-gfw.list`：通用代理列表。
+- `china-direct.list`：国内直连，合并了 ChinaMax 域名、下载工具、白名单与 Google 中国相关域名，已去重。建议配合 `GEOIP,CN,DIRECT` 使用，并放在 proxy-gfw.list 之后。
 
 规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD`，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。

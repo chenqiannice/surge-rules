@@ -1,0 +1,38 @@
+# Google Voice
+
+# ========== Web / app / media download ==========
+DOMAIN-SUFFIX,voice.google.com
+DOMAIN,voice.usercontent.google.com
+
+# ========== API / realtime signaling / contacts ==========
+DOMAIN,clients6.google.com
+DOMAIN,voice.clients6.google.com
+DOMAIN,signaler-pa.clients6.google.com
+DOMAIN,peoplestack-pa.clients6.google.com
+DOMAIN,waa-pa.clients6.google.com
+
+# ========== Calling (telephony) ==========
+DOMAIN-SUFFIX,telephony.goog
+
+# ========== STUN (UDP 19302) ==========
+DOMAIN,stun.l.google.com
+DOMAIN,stun1.l.google.com
+DOMAIN,stun2.l.google.com
+DOMAIN,stun3.l.google.com
+DOMAIN,stun4.l.google.com
+DOMAIN,lens.l.google.com
+
+# ========== Account auth / token ==========
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+
+# ========== Push notifications (FCM / mtalk) ==========
+DOMAIN-SUFFIX,mtalk.google.com
+DOMAIN,alt1-mtalk.google.com
+DOMAIN,alt2-mtalk.google.com
+DOMAIN,alt3-mtalk.google.com
+DOMAIN,alt4-mtalk.google.com
+DOMAIN,alt5-mtalk.google.com
+DOMAIN,alt6-mtalk.google.com
+DOMAIN,alt7-mtalk.google.com
+DOMAIN,alt8-mtalk.google.com
