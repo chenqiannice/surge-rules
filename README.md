@@ -25,6 +25,15 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/peacock
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/stan.list,📺 Stan
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/spotify.list,💿 Spotify
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/immersive-translate.list,🌐 Immersive Translate
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/usmart.list,🇭🇰 香港
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/douyin-direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/us-tv.list,💫 American streaming
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/nba.list,🏀 NBA
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/clubhouse.list,📻 Clubhouse
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/tidal.list,🇺🇲 美国
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple-news.list,🇺🇲 美国
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/dropbox.list,📦 Dropbox
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/speedtest.list,✈️ Speedtest
 ```
 
 `boccn-direct.list` 只有内地中国银行相关后缀，建议挂 `DIRECT`，并写在 `hk-banks.list` 前面，避免内地中行 App 风控。
@@ -46,5 +55,14 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/immersi
 - `paramount.list`：Paramount+，含 pplusstatic 与 CBS Interactive 流媒体平台域。
 - `peacock.list`：Peacock，主要覆盖 peacocktv.com 与 NBCUniversal OTT 平台 nbcuott.com。
 - `spotify.list`：Spotify，含 scdn / spotifycdn 自有 CDN，以及 Spotify 专用的 Akamai / Fastly 主机。
+- `usmart.list`：盈立证券（uSMART），含区域站与专用云存储主机。
+- `douyin-direct.list`：字节跳动 / 抖音，建议直连。
+- `us-tv.list`：ABC、CBS / Showtime / Pluto TV、FOX、NBC 与 Fubo，以及 Hulu 的少量补充域名。Hulu、Paramount+、Peacock 的主要域名分别见对应规则集。
+- `nba.list`：NBA，含直播 CDN 与相关服务主机。
+- `clubhouse.list`：Clubhouse，含应用、API 与 IP 段。
+- `tidal.list`：TIDAL 音乐。
+- `apple-news.list`：Apple News，建议放在通用 Apple 规则之前。
+- `dropbox.list`：Dropbox，含文件存储与分享域名。
+- `speedtest.list`：Speedtest，含 Ookla 与 speed.cloudflare.com。
 
 规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD`，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。
