@@ -98,7 +98,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `dazn.list`：DAZN。
 - `tiktok.list`：TikTok。其中 snssdk.com 也用于抖音，如需抖音直连，请把 douyin-direct.list 放在本规则集之前。
 - `microsoft.list`：微软服务，合并了 OneDrive、Microsoft 与 Bing。
-- `apple.list`：苹果服务，合并了 Apple 规则与 Apple 域名集，一条 RULE-SET 即可引用。
+- `apple.list`：苹果全套服务，已整合通用 Apple 规则与域名集、Apple TV+、Apple News 及 Apple Intelligence，一条 RULE-SET 即可覆盖。
 - `google-drive.list`：Google Drive 与 Google Docs。含 www.googleapis.com 与 googleusercontent.com，会命中其他 Google 服务的部分 API 与图片流量，建议放在 Google 专项规则之后。
 - `twitter.list`：Twitter / X。
 - `telegram.list`：Telegram，含域名与 IP 段。
