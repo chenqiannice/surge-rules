@@ -1,4 +1,4 @@
-# 人工智能分流（Grok / Gemini / ChatGPT / Claude）
+# 人工智能分流（Grok / Gemini / ChatGPT / Claude / Meta Muse & Meta AI）
 
 # ========== Grok / xAI / SpaceXSI ==========
 # x.ai 官网已跳转到 spacexsi.com（SpaceX Super Intelligence 品牌站）
@@ -170,3 +170,40 @@ DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 # 官方 Claude Code / Claude Science allowlist 中的 Anthropic 专用 Sentry 项目
 DOMAIN,o1158394.ingest.us.sentry.io
+
+# ========== Meta Muse / Meta AI ==========
+# Muse core (web / API / apps)
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,hatch.club
+# Cloud VM gateways
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,willow606.com
+DOMAIN,node.hatch.one
+# User content / generated assets / agent apps
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+# Meta AI
+DOMAIN-SUFFIX,meta.ai
+# Meta account / login / Graph
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN,www.instagram.com
+# Meta media / CDN (shared with other Meta apps)
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,cdn.whatsapp.net
+DOMAIN-SUFFIX,oculuscdn.com
+# Meta analytics
+DOMAIN-SUFFIX,fbpigeon.com
+# Meta privacy relay (OHTTP)
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-dev.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
