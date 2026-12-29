@@ -34,6 +34,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/tidal.l
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple-news.list,🇺🇲 美国
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/dropbox.list,📦 Dropbox
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/speedtest.list,✈️ Speedtest
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/google.list,🔍 谷歌服务
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/google-voice.list,🇺🇲 美国
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ban-ad.list,🛑 广告拦截
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/ban-program-ad.list,🍃 应用净化
@@ -86,6 +87,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `apple-news.list`：Apple News，建议放在通用 Apple 规则之前。
 - `dropbox.list`：Dropbox，含文件存储与分享域名。
 - `speedtest.list`：Speedtest，含 Ookla 与 speed.cloudflare.com。
+- `google.list`：Google 通用服务（搜索、Gmail、Voice、Drive、Maps、Play、Photos、账号与 CDN 等），已整合 Google Voice 与 Google Drive。建议放在 `ai.list`（Gemini）和 `youtube.list` 之后、`proxy-gfw.list` 之前。
 - `google-voice.list`：Google Voice，含 voice.google.com、telephony.goog、Voice API / 实时信令主机、STUN，以及账号登录 accounts.google.com、oauth2.googleapis.com 和推送 mtalk.google.com。建议指向固定的美国节点，并放在 google-drive.list 与通用代理规则之前。accounts.google.com、clients6.google.com、mtalk.google.com 也是其他 Google 服务共用的主机。
 - `ban-ad.list`：常见广告关键字与广告联盟。
 - `ban-program-ad.list`：常用应用的去广告规则。
