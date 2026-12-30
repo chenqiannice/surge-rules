@@ -70,7 +70,7 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `hk-banks.list`：香港银行，包括中银香港、汇丰、恒生、众安、汇立、蚂蚁银行（香港）/ AlipayHK，以及渣打、花旗香港、东亚、星展香港、Mox、Livi、平安数字银行等。Pay+、汇丰证券+ / Reward+、恒生投资快没有独立主域，已被对应银行后缀覆盖。
 - `boccn-direct.list`：内地中国银行，建议直连。
 - `schwab.list`：嘉信理财（Charles Schwab），含区域站、自有 CDN、thinkorswim、仍在使用的 TD Ameritrade 官方域，以及更名后的 DAFgiving360。thinkorswim 桌面端除 HTTPS 外还会走 WebSocket（如 `*.schwabcloud.com`），域名已收入；如使用透明代理，需放行 WSS，不能只开 HTTP 代理。
-- `ai.list`：Grok / xAI、Gemini / Google AI、ChatGPT / OpenAI、Claude / Anthropic、Meta Muse / Meta AI 共 5 个平台，143 条。Grok / Gemini 部分故意不收录过宽根域，例如 google.com、googleapis.com、x.com、accounts.google.com；Meta Muse / Meta AI 规则已从 `muse.list` 整合进来。
+- `ai.list`：Grok / xAI（含 Grok Bot）、Gemini / Google AI、ChatGPT / OpenAI、Claude / Anthropic、Meta Muse / Meta AI 共 5 个平台，148 条。Grok / Gemini 部分故意不收录过宽根域，例如 google.com、googleapis.com、x.com、accounts.google.com；Meta Muse / Meta AI 规则已从 `muse.list` 整合进来。Grok Bot 域名见官方文档 `docs.grok.com/grok-bot/proxies`（cursor.sh、cursor.com、cursorvm.com、cursor-cdn.com、cursorapi.com）。
 - `muse.list`：Meta Muse / Meta AI，含 Muse 核心域、云端 VM 网关、用户内容、Meta 账号登录与共用 CDN。已整合进 `ai.list`。
 - `disney-espn.list`：Disney+ 与 ESPN+（含 ESPN Select / Unlimited），含 BAMTech / Disney Streaming 共用平台与区域 disneyplus.* 域名。不收录整个 disney.com、go.com；印度 Hotstar 未收入。
 - `netflix.list`：Netflix，含 Open Connect 自有域以及官方测速站 fast.com，还有 Tudum 等品牌站。

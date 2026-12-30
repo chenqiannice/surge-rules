@@ -24,6 +24,12 @@ DOMAIN,grok.x.com
 # Grok Bot 市场静态资源（spacexsi.com / x.ai CSP 列出的专用桶名，不用 amazonaws.com 后缀）
 DOMAIN,grok-bot-marketplace-public-assets.s3.amazonaws.com
 DOMAIN,grok-bot-marketplace-public-assets.s3.us-east-1.amazonaws.com
+# Grok Bot（官方文档 docs.grok.com/grok-bot/proxies）
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
 
 # ========== Gemini / Google AI ==========
 # 只写 Gemini / AI Studio / Notebook / DeepMind / Labs 等专用主机
