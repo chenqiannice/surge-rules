@@ -2,21 +2,22 @@
 #!desc=只拦截 Soul 广告，不含私聊限制解除或会员解锁。首次启用前建议卸载重装 Soul，清掉已缓存的开屏广告。
 
 [Rule]
-DOMAIN,ssp.soulapp.cn,REJECT
-DOMAIN,soul-ad.soulapp.cn,REJECT
-DOMAIN,ad-r.soulapp.cn,REJECT
-DOMAIN,ad-h5-cdn.soulapp.cn,REJECT
-DOMAIN,ad-h5-station-cdn.soulapp.cn,REJECT
-DOMAIN,ssp.1rtb.com,REJECT
-DOMAIN,ssp.maplehaze.cn,REJECT
-DOMAIN,impdsp.meituan.com,REJECT
+DOMAIN,ssp.soulapp.cn,REJECT,extended-matching
+DOMAIN,soul-ad.soulapp.cn,REJECT,extended-matching
+DOMAIN,ad-r.soulapp.cn,REJECT,extended-matching
+DOMAIN,ad-h5-cdn.soulapp.cn,REJECT,extended-matching
+DOMAIN,ad-h5-station-cdn.soulapp.cn,REJECT,extended-matching
+DOMAIN,ssp.1rtb.com,REJECT,extended-matching
+DOMAIN,ssp.maplehaze.cn,REJECT,extended-matching
+DOMAIN,impdsp.meituan.com,REJECT,extended-matching
 
-[URL Rewrite]
-^https:\/\/ssp\.soulapp\.cn\/api - reject
-^https:\/\/post\.soulapp\.cn\/v\d\/post\/homepage\/guide\/card - reject
-^https:\/\/api-user\.soulapp\.cn\/furion\/position\/content - reject
-^https:\/\/activity\.soulapp\.cn\/commercial\/room\/resources - reject
-^https:\/\/api-a\.soulapp\.cn\/official\/scene\/module\?.*pageId=(HomePage_Main|MSoulMember_PayNew) - reject
+[Map Local]
+^https:\/\/47\.110\.187\.87\/winterfell\/(?:v2\/)?getIpByDomain data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https:\/\/ssp\.soulapp\.cn\/api data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https:\/\/post\.soulapp\.cn\/v\d\/post\/homepage\/guide\/card data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https:\/\/api-user\.soulapp\.cn\/furion\/position\/content data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https:\/\/activity\.soulapp\.cn\/commercial\/room\/resources data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+^https:\/\/api-a\.soulapp\.cn\/official\/scene\/module\?.*pageId=(HomePage_Main|MSoulMember_PayNew) data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [MITM]
-hostname = %APPEND% ssp.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn, activity.soulapp.cn, api-a.soulapp.cn
+hostname = %APPEND% 47.110.187.87, ssp.soulapp.cn, post.soulapp.cn, api-user.soulapp.cn, activity.soulapp.cn, api-a.soulapp.cn
