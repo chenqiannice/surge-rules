@@ -115,5 +115,6 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `china-media.list`：国内媒体，合并了哔哩哔哩、爱奇艺、优酷、腾讯视频等与人人影视。
 - `proxy-gfw.list`：通用代理列表。
 - `china-direct.list`：国内直连，合并了 ChinaMax 域名、下载工具、白名单与 Google 中国相关域名，已去重。建议配合 `GEOIP,CN,DIRECT` 使用，并放在 proxy-gfw.list 之后。
+- `soul.sgmodule`：Soul 去广告模块，只拦截广告。启用前需信任 MITM 证书并开启 HTTPS 解密。安装地址：https://raw.githubusercontent.com/chenqiannice/surge-rules/main/soul.sgmodule
 
 规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD` / `USER-AGENT` / `PROCESS-NAME` 等，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。
