@@ -45,7 +45,8 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/abema.l
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/dazn.list,🥊 DAZN
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/tiktok.list,🎵 Tiktok
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/microsoft.list,Ⓜ️ 微软服务
-RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple.list,🍎 苹果服务
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple-proxy.list,🇺🇲 美国
+RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/apple.list,DIRECT
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/google-drive.list,🤖️ 谷歌云盘
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/twitter.list,🐦 Twitter
 RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/telegram.list,📲 电报信息
@@ -60,6 +61,8 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 ```
 
 `boccn-direct.list` 只有内地中国银行相关后缀，建议挂 `DIRECT`，并写在 `hk-banks.list` 前面，避免内地中行 App 风控。
+
+`apple-proxy.list` 需写在 `apple.list` 前面：Apple TV+、Apple News、Apple Intelligence 走代理，`apple.list`（地图、App Store、iCloud 等）挂 `DIRECT`。
 
 ## 文件
 
@@ -99,7 +102,8 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `dazn.list`：DAZN。
 - `tiktok.list`：TikTok。其中 snssdk.com 也用于抖音，如需抖音直连，请把 douyin-direct.list 放在本规则集之前。
 - `microsoft.list`：微软服务，合并了 OneDrive、Microsoft 与 Bing。
-- `apple.list`：苹果全套服务，已整合通用 Apple 规则与域名集、Apple TV+、Apple News 及 Apple Intelligence，一条 RULE-SET 即可覆盖。
+- `apple-proxy.list`：Apple TV+、Apple News 与 Apple Intelligence，29 条。需写在 `apple.list` 前面并走代理；与挂 `DIRECT` 的 `apple.list` 搭配使用。
+- `apple.list`：苹果全套服务，已整合通用 Apple 规则与域名集、Apple TV+、Apple News 及 Apple Intelligence，一条 RULE-SET 即可覆盖。拆分时建议挂 `DIRECT`，并放在 `apple-proxy.list` 之后。
 - `google-drive.list`：Google Drive 与 Google Docs。含 www.googleapis.com 与 googleusercontent.com，会命中其他 Google 服务的部分 API 与图片流量，建议放在 Google 专项规则之后。
 - `twitter.list`：Twitter / X。
 - `telegram.list`：Telegram，含域名与 IP 段。
@@ -112,4 +116,4 @@ RULE-SET,https://raw.githubusercontent.com/chenqiannice/surge-rules/main/china-d
 - `proxy-gfw.list`：通用代理列表。
 - `china-direct.list`：国内直连，合并了 ChinaMax 域名、下载工具、白名单与 Google 中国相关域名，已去重。建议配合 `GEOIP,CN,DIRECT` 使用，并放在 proxy-gfw.list 之后。
 
-规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD`，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。
+规则格式为 Surge `RULE-SET` 可用的 `DOMAIN-SUFFIX` / `DOMAIN` / `DOMAIN-KEYWORD` / `USER-AGENT` / `PROCESS-NAME` 等，Quantumult 等客户端也可按同样后缀引用 raw 地址，策略同样在本地配置里指定。

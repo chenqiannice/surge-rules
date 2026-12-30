@@ -1,0 +1,36 @@
+# 苹果代理服务分流（Apple TV+ / Apple News / Apple Intelligence）
+
+# ========== Apple TV+ ==========
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN-SUFFIX,appletv.com
+DOMAIN-SUFFIX,appletv.fr
+DOMAIN-SUFFIX,appletv.wang
+DOMAIN-SUFFIX,appletvapp.apple
+DOMAIN,tv.applemusic.com
+DOMAIN,hls.itunes.apple.com
+DOMAIN,hls-amt.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
+DOMAIN,np-edge.itunes.apple.com
+DOMAIN,uts-api.itunes.apple.com
+DOMAIN,apple-tv-plus-press.apple.com
+
+# ========== Apple News ==========
+DOMAIN,apple.comscoreresearch.com
+DOMAIN,gateway.icloud.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,news-assets.apple.com
+DOMAIN,news-client.apple.com
+DOMAIN,news-edge.apple.com
+DOMAIN,news-events.apple.com
+DOMAIN-SUFFIX,apple.news
+USER-AGENT,AppleNews*
+USER-AGENT,com.apple.news*
+PROCESS-NAME,news
+
+# ========== Apple Intelligence ==========
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,guzzoni.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.apple.com
