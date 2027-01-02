@@ -34,3 +34,17 @@ DOMAIN,apple-relay.cloudflare.com
 DOMAIN,cp4.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple-relay.apple.com
+
+# Siri AI 后端与联网搜索
+DOMAIN,api-siri-prod.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+# PCC / Private Relay 中继
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,apple-relay.akamaized.net
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask.apple-dns.net
+DOMAIN,mask-t.apple-dns.net
+DOMAIN,mask-api.fe.apple-dns.net
+DOMAIN,mask-api.fe2.apple-dns.net
